@@ -12,12 +12,12 @@ You can access a pixel value by its row and column coordinates. For BGR image, i
 >>> img = cv2.imread('messi5.jpg')
 
 >>> px = img[100,100]
->>> print px
+>>> print(px)
 [157 166 200]
 
 # accessing only blue pixel
 >>> blue = img[100,100,0]
->>> print blue
+>>> print(blue)
 157
 
 # accessing RED value
@@ -35,13 +35,13 @@ Image properties include number of rows, columns and channels, type of image dat
 
 **Example:**
 ```python3
->>> print img.shape
+>>> print(img.shape)
 (342, 548, 3)
 
->>> print img.size
+>>> print(img.size)
 562248
 
->>> print img.dtype
+>>> print(img.dtype)
 uint8
 ```
 
@@ -86,10 +86,10 @@ You can add two images by OpenCV function, `cv2.add()` or simply by numpy operat
 >>> x = np.uint8([250])
 >>> y = np.uint8([10])
 
->>> print cv2.add(x,y) # 250+10 = 260 => 255
+>>> print(cv2.add(x,y)) # 250+10 = 260 => 255
 [[255]]
 
->>> print x+y          # 250+10 = 260 % 256 = 4
+>>> print(x+y)          # 250+10 = 260 % 256 = 4
 [4]
 ```
 
@@ -157,7 +157,7 @@ There are more than 150 color-space conversion methods available in OpenCV. But 
 ```python3
 import cv2
 flags = [i for i in dir(cv2) if i.startswith('COLOR_')]
-print flags
+print(flags)
 ```
 
 For color conversion, we use the function `cv2.cvtColor(input_image, flag)` where flag determines the type of conversion.
