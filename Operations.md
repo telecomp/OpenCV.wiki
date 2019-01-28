@@ -56,7 +56,7 @@ img[273:333, 100:160] = ball
 
 **Result:**
 <p align="center">
-<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/roi.jpg" width="600">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/roi.jpg">
 </p>
 
 # Splitting and Merging Image Channels
@@ -110,7 +110,7 @@ cv2.destroyAllWindows()
 
 **Result:**
 <p align="center">
-<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/blending.jpg" width="600">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/blending.jpg">
 </p>
 
 # Bitwise Operations
@@ -148,7 +148,7 @@ cv2.destroyAllWindows()
 
 **Result:**
 <p align="center">
-<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/overlay.jpg" width="600">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/overlay.jpg">
 </p>
 
 # Color-space
