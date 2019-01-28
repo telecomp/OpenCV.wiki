@@ -241,7 +241,7 @@ So it is time to see the final result of our drawing. As you studied in previous
 
 **Result:**
 <p align="center">
-<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/drawing.jpg" width="600">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/drawing.jpg">
 </p>
 
 **Exercises:** Try to create the logo of OpenCV using drawing functions available in OpenCV.
