@@ -162,4 +162,49 @@ print(flags)
 
 For color conversion, we use the function `cv2.cvtColor(input_image, flag)` where flag determines the type of conversion.
 
-[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Image-Processing "Image Processing")
+# Object Tracking
+In the previous subsection we know how to convert BGR image to HSV, we can use this to extract a colored object. In HSV, it is more easier to represent a color than RGB color-space. In the following we would like to tracking the blue object.
+
+**[Example](https://github.com/telecomp/OpenCV/blob/master/examples/object_tracking.py "Object Tracking"):**
+```python3
+import cv2
+import numpy as np
+
+cap = cv2.VideoCapture(0)
+
+while(1):
+
+    # Take each frame
+    _, frame = cap.read()
+
+    # Convert BGR to HSV
+    hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
+
+    # define range of blue color in HSV
+    lower_blue = np.array([110,50,50])
+    upper_blue = np.array([130,255,255])
+
+    # Threshold the HSV image to get only blue colors
+    mask = cv2.inRange(hsv, lower_blue, upper_blue)
+
+    # Bitwise-AND mask and original image
+    res = cv2.bitwise_and(frame,frame, mask= mask)
+
+    cv2.imshow('frame',frame)
+    cv2.imshow('mask',mask)
+    cv2.imshow('res',res)
+    k = cv2.waitKey(5) & 0xFF
+    if k == 27:
+        break
+
+cv2.destroyAllWindows()
+```
+
+**Sample Result:**
+<p align="center">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/frame.jpg">
+</p>
+
+**Exercises:** Try to find a way to extract more than one colored objects, for eg, extract red, blue, green objects simultaneously.
+
+[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Preprocessing "Preprocessing")
