@@ -1,5 +1,5 @@
 [[Home Page]](https://github.com/telecomp/OpenCV/wiki "Home Page")  
-[[Previous Page]](https://github.com/telecomp/OpenCV/wiki/Prerpocessing "Preprocessing")
+[[Previous Page]](https://github.com/telecomp/OpenCV/wiki/Prepocessing "Preprocessing")
 
 histogram is a graph or plot, which gives you an overall idea about the intensity distribution of an image. It is a plot with pixel values (ranging from 0 to 255, not always) in X-axis and corresponding number of pixels in the image on Y-axis.
 
