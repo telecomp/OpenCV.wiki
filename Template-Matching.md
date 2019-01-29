@@ -113,4 +113,4 @@ cv2.imwrite('res.png',img_rgb)
 <img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/res_mario.jpg">
 </p>
 
-[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Hough-Transform "Hough Transform")
+[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Hough-Transforms "Hough Transforms")
