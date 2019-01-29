@@ -1,3 +1,6 @@
+[[Home Page]](https://github.com/telecomp/OpenCV/wiki "Home Page")  
+[[Previous Page]](https://github.com/telecomp/OpenCV/wiki/Operations "Operations")
+
 # Object Tracking
 In the previous subsection we know how to convert BGR image to HSV, we can use this to extract a colored object. In HSV, it is more easier to represent a color than RGB color-space. In the following we would like to tracking the blue object.
 
@@ -481,3 +484,119 @@ Here we will learn to extract some frequently used properties of object.
 ### Aspect Ratio
 It is the ratio of width to height of bounding rect of the object.
 
+<p align="center">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/math/f9b59fc75e892c6f0b6b5cefb322c048f41d1e81.png">
+</p>
+
+**Example:**
+```python3
+x,y,w,h = cv2.boundingRect(cnt)
+aspect_ratio = float(w)/h
+```
+
+### Equivalent Diameter
+Equivalent Diameter is the diameter of the circle whose area is same as the contour area.
+
+<p align="center">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/math/dd455145891023674d52ad7f48d9ff5a2613e49b.png">
+</p>
+
+**Example:**
+```python3
+area = cv2.contourArea(cnt)
+equi_diameter = np.sqrt(4*area/np.pi)
+```
+
+### Orientation
+Orientation is the angle at which object is directed. Following method also gives the Major Axis and Minor Axis lengths.
+
+**Example:**
+```python3
+(x,y),(MA,ma),angle = cv2.fitEllipse(cnt)
+```
+
+### Mask and Pixel Points
+In some cases, we may need all the points which comprises that object.
+
+**Example:**
+```python3
+mask = np.zeros(imgray.shape,np.uint8)
+cv2.drawContours(mask,[cnt],0,255,-1)
+pixelpoints = np.transpose(np.nonzero(mask))
+#pixelpoints = cv2.findNonZero(mask)
+```
+
+### Max , Min Value and their locations
+We can find these parameters using a mask image.
+
+**Example:**
+```python3
+min_val, max_val, min_loc, max_loc = cv2.minMaxLoc(imgray,mask = mask)
+```
+
+### Mean Color or Mean Intensity
+Here, we can find the average color of an object. Or it can be average intensity of the object in grayscale mode. We again use the same mask to do it.
+
+**Example:**
+```python3
+mean_val = cv2.mean(im,mask = mask)
+```
+
+### Extreme Points
+Extreme Points means topmost, bottommost, rightmost and leftmost points of the object.
+
+**Example:**
+```python3
+leftmost = tuple(cnt[cnt[:,:,0].argmin()][0])
+rightmost = tuple(cnt[cnt[:,:,0].argmax()][0])
+topmost = tuple(cnt[cnt[:,:,1].argmin()][0])
+bottommost = tuple(cnt[cnt[:,:,1].argmax()][0])
+```
+
+**Result:**
+<p align="center">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/extremepoints.jpg">
+</p>
+
+## Contours Hierarchy
+
+<p align="center">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/ccomp_hierarchy.png">
+</p>
+
+# Match Shapes
+OpenCV comes with a function cv2.matchShapes() which enables us to compare two shapes, or two contours and returns a metric showing the similarity. The lower the result, the better match it is. It is calculated based on the hu-moment values.
+
+**Example:**
+```python3
+import cv2
+import numpy as np
+
+img1 = cv2.imread('star.jpg',0)
+img2 = cv2.imread('star2.jpg',0)
+
+ret, thresh = cv2.threshold(img1, 127, 255,0)
+ret, thresh2 = cv2.threshold(img2, 127, 255,0)
+contours,hierarchy = cv2.findContours(thresh,2,1)
+cnt1 = contours[0]
+contours,hierarchy = cv2.findContours(thresh2,2,1)
+cnt2 = contours[0]
+
+ret = cv2.matchShapes(cnt1,cnt2,1,0.0)
+print ret
+```
+
+**Result:**
+<p align="center">
+<img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/matchshapes.jpg">
+</p>
+
+* Matching Image A with itself = 0.0
+* Matching Image A with Image B = 0.001946
+* Matching Image A with Image C = 0.326911
+
+See, even image rotation doesn’t affect much on this comparison.
+
+**Exercise:** Compare images of digits or letters using `cv2.matchShapes()` (That would be a simple step towards OCR).
+
+[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Histogram "Histogram")
