@@ -1,4 +1,4 @@
-[[Home Page]](https://github.com/telecomp/OpenCV/wiki "Home Page")
+[[Home Page]](https://github.com/telecomp/OpenCV/wiki "Home Page")  
 [[Previous Page]](https://github.com/telecomp/OpenCV/wiki/Template-Matching "Template Matching")
 
 # Hough Line Transform
