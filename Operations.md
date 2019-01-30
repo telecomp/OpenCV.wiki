@@ -1,5 +1,5 @@
 [[Home Page]](https://github.com/telecomp/OpenCV/wiki "Home Page")  
-[[Previous Page]](https://github.com/telecomp/OpenCV/wiki/Basic "Basic")
+[[Previous Page]](https://github.com/telecomp/OpenCV/wiki/Basic-Concepts "Basic Concepts")
 
 # Accessing and Modifying pixel values
 You can access a pixel value by its row and column coordinates. For BGR image, it returns an array of Blue, Green, Red values. For grayscale image, just corresponding intensity is returned.
