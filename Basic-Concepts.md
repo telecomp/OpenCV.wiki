@@ -378,4 +378,4 @@ while(1):
 cv2.destroyAllWindows()
 ```
 
-[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Operations "Operations")
+[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Basic-Operations "Basic Operations")
