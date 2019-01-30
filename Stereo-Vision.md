@@ -39,4 +39,4 @@ Below image contains the original image (left) and its disparity map (right). As
 <img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/disparity_map.jpg">
 </p>
 
-[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Object-Detection "Object Detection")
+[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Face-Detection "Face Detection")
