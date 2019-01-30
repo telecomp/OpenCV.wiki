@@ -17,4 +17,4 @@ import cv2
 print cv2.__version__
 ```
 
-[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Basic "Basic")
+[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Basic-Concepts "Basic Concepts")
