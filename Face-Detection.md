@@ -45,3 +45,5 @@ cv2.destroyAllWindows()
 <p align="center">
 <img src="https://opencv-python-tutroals.readthedocs.io/en/latest/_images/face.jpg">
 </p>
+
+[[Next Page]](https://github.com/telecomp/OpenCV/wiki/Medical-Imaging "Medical Imaging")
