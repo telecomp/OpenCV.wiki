@@ -1,4 +1,5 @@
 - **[Home](https://github.com/telecomp/OpenCV/wiki)**
+- [Human Visual System](https://github.com/telecomp/OpenCV/wiki/Human-Visual-System)
 - [Installation](https://github.com/telecomp/OpenCV/wiki/Installation)  
 - [Basic Concepts](https://github.com/telecomp/OpenCV/wiki/Basic-Concepts)  
 - [Basic Operations](https://github.com/telecomp/OpenCV/wiki/Basic-Operations)  
