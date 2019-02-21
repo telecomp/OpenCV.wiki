@@ -5,6 +5,7 @@ Currently OpenCV supports a wide variety of programming languages like C++, Pyth
 OpenCV-Python is the Python API of OpenCV. It combines the best qualities of OpenCV C++ API and Python language.
 
 **Headlines:**
+- [Human Visual System](https://github.com/telecomp/OpenCV/wiki/Human-Visual-System)
 - [Installation](https://github.com/telecomp/OpenCV/wiki/Installation)  
 - [Basic Concepts](https://github.com/telecomp/OpenCV/wiki/Basic-Concepts)  
 - [Basic Operations](https://github.com/telecomp/OpenCV/wiki/Basic-Operations)  
